@@ -375,7 +375,7 @@ trader = EnhancedUpstoxAutoTrader(
     api_key="f6afac6c-2497-4955-bad0-a320693dd5d9",
     api_secret="ni461dfq4s",
     access_token="eyJ0eXAiOiJKV1QiLCJrZXlfaWQiOiJza192MS4wIiwiYWxnIjoiSFMyNTYifQ.eyJzdWIiOiI0QUNIWEMiLCJqdGkiOiI2OTBkNjg3ODg0OGIyZjE5Zjc0ZGNkMzAiLCJpc011bHRpQ2xpZW50IjpmYWxzZSwiaXNQbHVzUGxhbiI6ZmFsc2UsImlhdCI6MTc2MjQ4NjM5MiwiaXNzIjoidWRhcGktZ2F0ZXdheS1zZXJ2aWNlIiwiZXhwIjoxNzYyNTUyODAwfQ.ZBUv5YbrTqb9wVh_Mqeo2FlYb4tKhwTCdW28KxwX-O4",
-    initial_cash=500000
+    initial_cash=100000
 )
 
 
